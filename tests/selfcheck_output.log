@@ -9,7 +9,6 @@
 [PASS] example/repeat_labels_across_chunks peak_bytes>0 -- 1136
 [PASS] example/repeat_labels_across_chunks recomputed_frames==2T -- 24 vs 24
 [PASS] example/repeat_labels_across_chunks single graph invariant flag
-wrote /workspace/examples/expected_response.json
 [PASS] minimal-single-label-T1 legal
 [PASS] minimal-single-label-T1 chunked-vs-reference passed<=1e-6 -- max_err=5.551e-17
 [PASS] minimal-single-label-T1 loss abs<=1e-6 -- 0.000e+00
@@ -122,16 +121,18 @@ wrote /workspace/examples/expected_response.json
 [PASS] longish-random-2 single graph invariant flag
 [PASS] random-0 tgt=[6, 7, 2, 7, 6, 4] legal
 [PASS] random-0 tgt=[6, 7, 2, 7, 6, 4] chunked-vs-reference passed<=1e-6 -- max_err=2.220e-15
+[PASS] random-0 tgt=[6, 7, 2, 7, 6, 4] loss abs<=1e-6 -- 0.000e+00
 /tmp/ctc-venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
   from starlette.testclient import TestClient as TestClient  # noqa
-2026-12-08 17:25:04,588 INFO httpx: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
-2026-12-08 17:25:04,617 INFO ctc_chunk.api: verify ok: loss_diff=0.000e+00 dW=7.327e-15 db=1.776e-15 passed=True peak_bytes=1136 recomputed_frames=24
-2026-12-08 17:25:04,619 INFO httpx: HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
-2026-12-08 17:25:04,628 INFO ctc_chunk.api: illegal alignment: 无合法 CTC 对齐：目标序列 [5, 5] 长度 L=2，其中相邻相同标签 1 对；按 CTC 规则，每对相邻相同标签之间必须至少有 1 个空白(0)帧隔开，因此整段至少需要 3 个有效帧，而各块有效帧合计 T=2（每块 [1, 1]）。
-2026-12-08 17:25:04,630 INFO httpx: HTTP Request: POST http://testserver/api/ctc/verify "HTTP/1.1 200 OK"
-2026-12-08 17:25:04,634 WARNING ctc_chunk.api: bad request: 目标标签中包含空白标签 0；targets 应只含非空标签 (>=1)
-2026-12-08 17:25:04,635 INFO httpx: HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
-[PASS] random-0 tgt=[6, 7, 2, 7, 6, 4] loss abs<=1e-6 -- 0.000e+00
+2026-12-08 19:15:49,998 INFO httpx: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-12-08 19:15:50,033 INFO ctc_chunk.api: verify ok: loss_diff=0.000e+00 dW=7.327e-15 db=1.776e-15 passed=True peak_bytes=1136 recomputed_frames=24
+2026-12-08 19:15:50,034 INFO httpx: HTTP Request: POST http://testserver/verify "HTTP/1.1 200 OK"
+2026-12-08 19:15:50,044 INFO ctc_chunk.api: illegal alignment: 无合法 CTC 对齐：目标序列 [5, 5] 长度 L=2，其中相邻相同标签 1 对；按 CTC 规则，每对相邻相同标签之间必须至少有 1 个空白(0)帧隔开，因此整段至少需要 3 个有效帧，而各块有效帧合计 T=2（每块 [1, 1]）。
+2026-12-08 19:15:50,048 INFO httpx: HTTP Request: POST http://testserver/api/ctc/verify "HTTP/1.1 200 OK"
+2026-12-08 19:15:50,055 WARNING ctc_chunk.api: bad request: 目标标签中包含空白标签 0；targets 应只含非空标签 (>=1)
+2026-12-08 19:15:50,056 INFO httpx: HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
+2026-12-08 19:15:50,060 WARNING ctc_chunk.api: bad request: 字段 chunks 必须是非空数组，元素为特征块
+2026-12-08 19:15:50,061 INFO httpx: HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
 [PASS] random-0 tgt=[6, 7, 2, 7, 6, 4] dW abs<=1e-6 -- 2.220e-15
 [PASS] random-0 tgt=[6, 7, 2, 7, 6, 4] db abs<=1e-6 -- 1.776e-15
 [PASS] random-0 tgt=[6, 7, 2, 7, 6, 4] vs nn.CTCLoss grader loss -- dL=0.000e+00 ref=13.097304
@@ -230,12 +231,10 @@ wrote /workspace/examples/expected_response.json
 [PASS] illegal peak bytes reported
 [PASS] illegal reference inf noted -- {'loss': None, 'note': "参考 F.ctc_loss(reduction='sum') 前向结果为 inf（与分块路判定一致）"}
 [PASS] triple-repeat T=1 illegal -- 无合法 CTC 对齐：目标序列 [1, 1, 1] 长度 L=3，其中相邻相同标签 2 对；按 CTC 规则，每对相邻相同标签之间必须至少有 1 个空白(0)帧隔开，因此整段至少需要 5 个有效帧，而各块有效帧合计 T=1（每块 [1]）。
-[PASS] GET /health 200 -- {"status":"ok","service":"ctc-chunk-verify","version":"1.0.0","torch":"2.15.0+cpu","device":"cpu","torch_threads":4}
+[PASS] GET /health 200 -- {"status":"ok","service":"ctc-chunk-verify","version":"1.1.0","torch":"2.15.0+cpu","device":"cpu","torch_threads":4}
 [PASS] POST /verify example 200 -- {"service":"ctc-chunk-verify","status":"ok","legal_alignment":true,"reason":null,"request_summary":{"chunk_count_in_request":2,"chunk_count_used":2,"feature_dim":4,"vocab_size":7,"targets":[3,3],"target_length":2,"blank":0,"precision":"float64","total_valid_frames":12,"valid_frames_per_chunk":[6,6],
 [PASS] HTTP example passed -- {'tolerance': 1e-06, 'criterion': '分块路与参考路损失及 W/b 梯度逐项绝对误差 <= tolerance', 'max_abs_loss_error': 0.0, 'max_abs_weight_grad_error': 7.327471962526033e-15, 'max_abs_bias_grad_error': 1.7763568394002505e-15, 'max_abs_error_overall': 7.327471962526033e-15, 'weight_elements_within_tolerance': 28, 'weight_elements_total': 28, 'bias_elements_within_tolerance': 7, 'bias_elements_total': 7, 'passed': True}
 [PASS] POST /api/ctc/verify illegal 200+legal=false -- {"service":"ctc-chunk-verify","status":"ok","legal_alignment":false,"reason":"无合法 CTC 对齐：目标序列 [5, 5] 长度 L=2，其中相邻相同标签 1 对；按 CTC 规则，每对相邻相同标签之间必须至少有 1 个空白(0)帧隔开，因此整段至少需要 3 个有效帧，而各块有效帧合计 T=2（每块 [1, 1]）。",
-2026-12-08 17:25:04,639 WARNING ctc_chunk.api: bad request: 字段 chunks 必须是非空数组，元素为特征块
-2026-12-08 17:25:04,639 INFO httpx: HTTP Request: POST http://testserver/verify "HTTP/1.1 400 Bad Request"
 [PASS] target contains blank 0 -> 400 -- 400 {"detail":"目标标签中包含空白标签 0；targets 应只含非空标签 (>=1)"}
 [PASS] empty chunks -> 400 -- 400
 
@@ -243,4 +242,3 @@ wrote /workspace/examples/expected_response.json
 SELF-CHECK ALL PASSED: 227 checks
 主样例最大绝对误差: loss=0.000e+00 dW=7.327e-15 db=1.776e-15
 主样例对齐峰值字节: 1136；重算对齐帧数: 24
-EXIT=0

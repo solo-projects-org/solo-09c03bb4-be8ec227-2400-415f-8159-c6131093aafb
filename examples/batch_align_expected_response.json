@@ -1,0 +1,134 @@
+{
+  "service": "ctc-batch-forced-alignment",
+  "status": "ok",
+  "precision": "float64",
+  "limits": {
+    "max_recordings": 4,
+    "max_valid_frames_per_recording": 4096,
+    "max_labels_per_recording": 32,
+    "max_forward_valid_frames": 64,
+    "alignment_budget_bytes": 131072
+  },
+  "batch_summary": {
+    "recordings_received": 2,
+    "recordings_legal": 2,
+    "recordings_illegal": 0,
+    "head_forward_calls": 1,
+    "recomputed_alignment_frames": 0,
+    "acoustic_output_peak_bytes": 8352,
+    "alignment_peak_bytes": 3584,
+    "single_forward_batched": true,
+    "shared_acoustic_head": {
+      "vocab_size_V": 9,
+      "feature_dim_D": 5,
+      "head_provided": true,
+      "deterministic_seed": null
+    }
+  },
+  "results": [
+    {
+      "recording_id": "rec-batch-a",
+      "legal_alignment": true,
+      "reason": null,
+      "log_probability": -57.80964707011556,
+      "target_intervals": [
+        {
+          "target_position": 0,
+          "label": 1,
+          "start_frame": 1,
+          "end_frame": 2
+        },
+        {
+          "target_position": 1,
+          "label": 2,
+          "start_frame": 9,
+          "end_frame": 15
+        },
+        {
+          "target_position": 2,
+          "label": 1,
+          "start_frame": 16,
+          "end_frame": 18
+        }
+      ],
+      "diagnostics": {
+        "total_valid_frames": 28,
+        "padded_frames_skipped": 6,
+        "window_valid_frames": [
+          28
+        ],
+        "head_forward_calls": 0,
+        "recomputed_alignment_frames": 0,
+        "acoustic_output_peak_bytes": 8352,
+        "alignment_peak_bytes": 3584,
+        "batched_single_forward": true,
+        "memory_breakdown": {
+          "dtype": "float64",
+          "dtype_bytes": 8,
+          "expanded_length_U": 7,
+          "window_count": 1,
+          "window_valid_frames": [
+            28
+          ],
+          "boundary_checkpoint_bytes": 0,
+          "max_forward_valid_frames": 28,
+          "max_forward_valid_frames_limit": 64,
+          "acoustic_output_peak_note": "任何时刻驻留的声学输出至多覆盖 64 个有效帧",
+          "alignment_budget_bytes": 131072,
+          "batched_single_forward": true,
+          "acoustic_output_peak_bytes": 0,
+          "alignment_peak_accounting": "对齐峰值=窗口边界检查点 + 单窗 Viterbi 分数表(A,float64) + 回溯选择表(choice,int8) + 最终路径张量(int8,T 帧) + 发射表(E,float64) + 行递推临时量；全程不保留整段 DP 表，任一时刻只驻留当前窗口的表"
+        }
+      }
+    },
+    {
+      "recording_id": "rec-batch-b",
+      "legal_alignment": true,
+      "reason": null,
+      "log_probability": -62.664385867300105,
+      "target_intervals": [
+        {
+          "target_position": 0,
+          "label": 3,
+          "start_frame": 0,
+          "end_frame": 5
+        },
+        {
+          "target_position": 1,
+          "label": 3,
+          "start_frame": 19,
+          "end_frame": 24
+        }
+      ],
+      "diagnostics": {
+        "total_valid_frames": 30,
+        "padded_frames_skipped": 6,
+        "window_valid_frames": [
+          30
+        ],
+        "head_forward_calls": 0,
+        "recomputed_alignment_frames": 0,
+        "acoustic_output_peak_bytes": 8352,
+        "alignment_peak_bytes": 2740,
+        "batched_single_forward": true,
+        "memory_breakdown": {
+          "dtype": "float64",
+          "dtype_bytes": 8,
+          "expanded_length_U": 5,
+          "window_count": 1,
+          "window_valid_frames": [
+            30
+          ],
+          "boundary_checkpoint_bytes": 0,
+          "max_forward_valid_frames": 30,
+          "max_forward_valid_frames_limit": 64,
+          "acoustic_output_peak_note": "任何时刻驻留的声学输出至多覆盖 64 个有效帧",
+          "alignment_budget_bytes": 131072,
+          "batched_single_forward": true,
+          "acoustic_output_peak_bytes": 0,
+          "alignment_peak_accounting": "对齐峰值=窗口边界检查点 + 单窗 Viterbi 分数表(A,float64) + 回溯选择表(choice,int8) + 最终路径张量(int8,T 帧) + 发射表(E,float64) + 行递推临时量；全程不保留整段 DP 表，任一时刻只驻留当前窗口的表"
+        }
+      }
+    }
+  ]
+}

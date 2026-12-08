@@ -1,0 +1,10 @@
+# Python 字节码与本地环境（不影响交付；构建排除另见 .dockerignore）
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store

@@ -20,6 +20,14 @@ if ROOT not in sys.path:
     sys.path.insert(0, ROOT)
 
 from app.ctc_chunk import run_verification  # noqa: E402
+from app.batch_align import (  # noqa: E402
+    ALIGNMENT_BUDGET_BYTES,
+    MAX_FORWARD_FRAMES,
+    align_recording,
+    normalize_batch_request,
+    reference_full_viterbi,
+    run_batch_alignment,
+)
 
 EX_DIR = os.path.join(ROOT, "examples")
 
@@ -68,3 +76,85 @@ def test_padding_frames_are_skipped() -> None:
     d = (torch.tensor(base["gradients"]["weight"]["chunked"])
          - torch.tensor(more["gradients"]["weight"]["chunked"])).abs().max().item()
     assert d <= 1e-12
+
+
+# ---------------------------------------------------------------------------
+# 批量 CTC 强制对齐
+# ---------------------------------------------------------------------------
+def _load_batch(name: str) -> dict:
+    with open(os.path.join(EX_DIR, name), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def test_batch_basic_single_forward_and_intervals() -> None:
+    res = run_batch_alignment(_load_batch("batch_align_basic.json"))
+    s = res["batch_summary"]
+    assert s["recordings_received"] == 2 and s["recordings_legal"] == 2
+    assert s["head_forward_calls"] == 1
+    assert s["single_forward_batched"] is True
+    assert s["recomputed_alignment_frames"] == 0
+    assert s["alignment_peak_bytes"] <= ALIGNMENT_BUDGET_BYTES
+    for item in res["results"]:
+        assert item["legal_alignment"] is True
+        assert item["diagnostics"]["batched_single_forward"] is True
+        for iv in item["target_intervals"]:
+            assert 0 <= iv["start_frame"] < iv["end_frame"] <= item["diagnostics"]["total_valid_frames"]
+
+
+def test_batch_long_multi_window_limits_and_reference() -> None:
+    res = run_batch_alignment(_load_batch("batch_align_long.json"))
+    s = res["batch_summary"]
+    assert s["single_forward_batched"] is False
+    assert s["head_forward_calls"] == 12          # 4+4 窗 + 2+2 窗
+    assert s["recomputed_alignment_frames"] == 270  # 200 + 70
+    assert s["alignment_peak_bytes"] <= ALIGNMENT_BUDGET_BYTES
+    # 流式路径与整段 Viterbi 参考：分数逐位相等、区间一致
+    head, recs = normalize_batch_request(_load_batch("batch_align_long.json"))
+    for rec in recs:
+        out = align_recording(rec, head)
+        ref_score, ref_iv = reference_full_viterbi(rec, head)
+        assert abs(out.score - ref_score) <= 1e-6
+        assert out.intervals == ref_iv
+        assert all(w <= MAX_FORWARD_FRAMES for w in out.window_valid_frames)
+
+
+def test_batch_illegal_only_reports_that_recording() -> None:
+    res = run_batch_alignment(_load_batch("batch_align_illegal.json"))
+    s = res["batch_summary"]
+    assert s["recordings_received"] == 3
+    assert s["recordings_legal"] == 2 and s["recordings_illegal"] == 1
+    assert s["head_forward_calls"] == 1          # 两条合法录音合批一次
+    by_id = {r["recording_id"]: r for r in res["results"]}
+    ill = by_id["rec-ill-c"]
+    assert ill["legal_alignment"] is False
+    assert ill["log_probability"] is None and ill["target_intervals"] == []
+    assert "空白" in ill["reason"] and "至少需要 3" in ill["reason"]
+    assert by_id["rec-ok-a"]["legal_alignment"] is True
+    assert by_id["rec-ok-b"]["legal_alignment"] is True
+
+
+def test_batch_order_and_padding_invariance() -> None:
+    req = _load_batch("batch_align_basic.json")
+    a = run_batch_alignment(req)
+    rev = json.loads(json.dumps(req))
+    rev["recordings"] = list(reversed(rev["recordings"]))
+    b = run_batch_alignment(rev)
+    for rid in ("rec-batch-a", "rec-batch-b"):
+        ra = next(x for x in a["results"] if x["recording_id"] == rid)
+        rb = next(x for x in b["results"] if x["recording_id"] == rid)
+        assert ra["log_probability"] == rb["log_probability"]
+        assert ra["target_intervals"] == rb["target_intervals"]
+    # 改变补齐内容（有效帧不变）结果照旧
+    padded = json.loads(json.dumps(req))
+    for rec in padded["recordings"]:
+        for ch in rec["chunks"]:
+            n = ch["valid_frames"]
+            for row in ch["features"][n:]:
+                for j in range(len(row)):
+                    row[j] = 12345.0
+    c = run_batch_alignment(padded)
+    for rid in ("rec-batch-a", "rec-batch-b"):
+        ra = next(x for x in a["results"] if x["recording_id"] == rid)
+        rc = next(x for x in c["results"] if x["recording_id"] == rid)
+        assert ra["log_probability"] == rc["log_probability"]
+        assert ra["target_intervals"] == rc["target_intervals"]

@@ -1,0 +1,557 @@
+[PASS] single-label-T1 legal
+[PASS] single-label-T1 score vs full Viterbi <=1e-6 -- stream=-2.1230696066605113 ref=-2.1230696066605113 diff=0.000e+00
+[PASS] single-label-T1 intervals identical -- stream=[{'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}] ref=[{'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}]
+[PASS] single-label-T1 full state path identical -- mismatch frames=[]
+[PASS] single-label-T1 interval[0] well-formed -- {'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}
+[PASS] single-label-T1 interval[0] ordered -- {'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}
+[PASS] single-label-T1 windows <=64 frames -- [1]
+[PASS] single-label-T1 alignment peak <=128KiB -- 168 B
+[PASS] single-label-T1 acoustic peak >0
+[PASS] single-label-T1 head calls formula -- 1 vs 1
+[PASS] single-label-T1 recomputed frames formula -- 0 vs 0
+[PASS] distinct-pair-min-T2 legal
+[PASS] distinct-pair-min-T2 score vs full Viterbi <=1e-6 -- stream=-5.026173607028491 ref=-5.026173607028491 diff=0.000e+00
+[PASS] distinct-pair-min-T2 intervals identical -- stream=[{'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 2, 'start_frame': 1, 'end_frame': 2}] ref=[{'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 2, 'start_frame': 1, 'end_frame': 2}]
+[PASS] distinct-pair-min-T2 full state path identical -- mismatch frames=[]
+[PASS] distinct-pair-min-T2 interval[0] well-formed -- {'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}
+[PASS] distinct-pair-min-T2 interval[0] ordered -- {'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}
+[PASS] distinct-pair-min-T2 interval[1] well-formed -- {'target_position': 1, 'label': 2, 'start_frame': 1, 'end_frame': 2}
+[PASS] distinct-pair-min-T2 interval[1] ordered -- {'target_position': 1, 'label': 2, 'start_frame': 1, 'end_frame': 2}
+[PASS] distinct-pair-min-T2 windows <=64 frames -- [2]
+[PASS] distinct-pair-min-T2 alignment peak <=128KiB -- 332 B
+[PASS] distinct-pair-min-T2 acoustic peak >0
+[PASS] distinct-pair-min-T2 head calls formula -- 1 vs 1
+[PASS] distinct-pair-min-T2 recomputed frames formula -- 0 vs 0
+[PASS] repeat-pair-min-T3 legal
+[PASS] repeat-pair-min-T3 score vs full Viterbi <=1e-6 -- stream=-7.786115772453718 ref=-7.786115772453718 diff=0.000e+00
+[PASS] repeat-pair-min-T3 intervals identical -- stream=[{'target_position': 0, 'label': 2, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 2, 'start_frame': 2, 'end_frame': 3}] ref=[{'target_position': 0, 'label': 2, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 2, 'start_frame': 2, 'end_frame': 3}]
+[PASS] repeat-pair-min-T3 full state path identical -- mismatch frames=[]
+[PASS] repeat-pair-min-T3 interval[0] well-formed -- {'target_position': 0, 'label': 2, 'start_frame': 0, 'end_frame': 1}
+[PASS] repeat-pair-min-T3 interval[0] ordered -- {'target_position': 0, 'label': 2, 'start_frame': 0, 'end_frame': 1}
+[PASS] repeat-pair-min-T3 interval[1] well-formed -- {'target_position': 1, 'label': 2, 'start_frame': 2, 'end_frame': 3}
+[PASS] repeat-pair-min-T3 interval[1] ordered -- {'target_position': 1, 'label': 2, 'start_frame': 2, 'end_frame': 3}
+[PASS] repeat-pair-min-T3 windows <=64 frames -- [3]
+[PASS] repeat-pair-min-T3 alignment peak <=128KiB -- 418 B
+[PASS] repeat-pair-min-T3 acoustic peak >0
+[PASS] repeat-pair-min-T3 head calls formula -- 1 vs 1
+[PASS] repeat-pair-min-T3 recomputed frames formula -- 0 vs 0
+[PASS] repeat-pair-split-1+2 legal
+[PASS] repeat-pair-split-1+2 score vs full Viterbi <=1e-6 -- stream=-8.716925780446307 ref=-8.716925780446307 diff=0.000e+00
+[PASS] repeat-pair-split-1+2 intervals identical -- stream=[{'target_position': 0, 'label': 3, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 3, 'start_frame': 2, 'end_frame': 3}] ref=[{'target_position': 0, 'label': 3, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 3, 'start_frame': 2, 'end_frame': 3}]
+[PASS] repeat-pair-split-1+2 full state path identical -- mismatch frames=[]
+[PASS] repeat-pair-split-1+2 interval[0] well-formed -- {'target_position': 0, 'label': 3, 'start_frame': 0, 'end_frame': 1}
+[PASS] repeat-pair-split-1+2 interval[0] ordered -- {'target_position': 0, 'label': 3, 'start_frame': 0, 'end_frame': 1}
+[PASS] repeat-pair-split-1+2 interval[1] well-formed -- {'target_position': 1, 'label': 3, 'start_frame': 2, 'end_frame': 3}
+[PASS] repeat-pair-split-1+2 interval[1] ordered -- {'target_position': 1, 'label': 3, 'start_frame': 2, 'end_frame': 3}
+[PASS] repeat-pair-split-1+2 windows <=64 frames -- [3]
+[PASS] repeat-pair-split-1+2 alignment peak <=128KiB -- 418 B
+[PASS] repeat-pair-split-1+2 acoustic peak >0
+[PASS] repeat-pair-split-1+2 head calls formula -- 1 vs 1
+[PASS] repeat-pair-split-1+2 recomputed frames formula -- 0 vs 0
+[PASS] triple-repeat-min-T5 legal
+[PASS] triple-repeat-min-T5 score vs full Viterbi <=1e-6 -- stream=-9.099213827806107 ref=-9.099213827806107 diff=0.000e+00
+[PASS] triple-repeat-min-T5 intervals identical -- stream=[{'target_position': 0, 'label': 7, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 7, 'start_frame': 2, 'end_frame': 3}, {'target_position': 2, 'label': 7, 'start_frame': 4, 'end_frame': 5}] ref=[{'target_position': 0, 'label': 7, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 7, 'start_frame': 2, 'end_frame': 3}, {'target_position': 2, 'label': 7, 'start_frame': 4, 'end_frame': 5}]
+[PASS] triple-repeat-min-T5 full state path identical -- mismatch frames=[]
+[PASS] triple-repeat-min-T5 interval[0] well-formed -- {'target_position': 0, 'label': 7, 'start_frame': 0, 'end_frame': 1}
+[PASS] triple-repeat-min-T5 interval[0] ordered -- {'target_position': 0, 'label': 7, 'start_frame': 0, 'end_frame': 1}
+[PASS] triple-repeat-min-T5 interval[1] well-formed -- {'target_position': 1, 'label': 7, 'start_frame': 2, 'end_frame': 3}
+[PASS] triple-repeat-min-T5 interval[1] ordered -- {'target_position': 1, 'label': 7, 'start_frame': 2, 'end_frame': 3}
+[PASS] triple-repeat-min-T5 interval[2] well-formed -- {'target_position': 2, 'label': 7, 'start_frame': 4, 'end_frame': 5}
+[PASS] triple-repeat-min-T5 interval[2] ordered -- {'target_position': 2, 'label': 7, 'start_frame': 4, 'end_frame': 5}
+[PASS] triple-repeat-min-T5 windows <=64 frames -- [5]
+[PASS] triple-repeat-min-T5 alignment peak <=128KiB -- 824 B
+[PASS] triple-repeat-min-T5 acoustic peak >0
+[PASS] triple-repeat-min-T5 head calls formula -- 1 vs 1
+[PASS] triple-repeat-min-T5 recomputed frames formula -- 0 vs 0
+[PASS] aba-cross-chunks legal
+[PASS] aba-cross-chunks score vs full Viterbi <=1e-6 -- stream=-13.227818955820734 ref=-13.227818955820734 diff=0.000e+00
+[PASS] aba-cross-chunks intervals identical -- stream=[{'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 2, 'start_frame': 1, 'end_frame': 3}, {'target_position': 2, 'label': 1, 'start_frame': 3, 'end_frame': 4}] ref=[{'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 2, 'start_frame': 1, 'end_frame': 3}, {'target_position': 2, 'label': 1, 'start_frame': 3, 'end_frame': 4}]
+[PASS] aba-cross-chunks full state path identical -- mismatch frames=[]
+[PASS] aba-cross-chunks interval[0] well-formed -- {'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}
+[PASS] aba-cross-chunks interval[0] ordered -- {'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}
+[PASS] aba-cross-chunks interval[1] well-formed -- {'target_position': 1, 'label': 2, 'start_frame': 1, 'end_frame': 3}
+[PASS] aba-cross-chunks interval[1] ordered -- {'target_position': 1, 'label': 2, 'start_frame': 1, 'end_frame': 3}
+[PASS] aba-cross-chunks interval[2] well-formed -- {'target_position': 2, 'label': 1, 'start_frame': 3, 'end_frame': 4}
+[PASS] aba-cross-chunks interval[2] ordered -- {'target_position': 2, 'label': 1, 'start_frame': 3, 'end_frame': 4}
+[PASS] aba-cross-chunks windows <=64 frames -- [7]
+[PASS] aba-cross-chunks alignment peak <=128KiB -- 1064 B
+[PASS] aba-cross-chunks acoustic peak >0
+[PASS] aba-cross-chunks head calls formula -- 1 vs 1
+[PASS] aba-cross-chunks recomputed frames formula -- 0 vs 0
+[PASS] double-repeat-pairs legal
+[PASS] double-repeat-pairs score vs full Viterbi <=1e-6 -- stream=-15.245742373015531 ref=-15.245742373015531 diff=0.000e+00
+[PASS] double-repeat-pairs intervals identical -- stream=[{'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 1, 'start_frame': 2, 'end_frame': 3}, {'target_position': 2, 'label': 2, 'start_frame': 3, 'end_frame': 4}, {'target_position': 3, 'label': 2, 'start_frame': 5, 'end_frame': 6}] ref=[{'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 1, 'start_frame': 2, 'end_frame': 3}, {'target_position': 2, 'label': 2, 'start_frame': 3, 'end_frame': 4}, {'target_position': 3, 'label': 2, 'start_frame': 5, 'end_frame': 6}]
+[PASS] double-repeat-pairs full state path identical -- mismatch frames=[]
+[PASS] double-repeat-pairs interval[0] well-formed -- {'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}
+[PASS] double-repeat-pairs interval[0] ordered -- {'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 1}
+[PASS] double-repeat-pairs interval[1] well-formed -- {'target_position': 1, 'label': 1, 'start_frame': 2, 'end_frame': 3}
+[PASS] double-repeat-pairs interval[1] ordered -- {'target_position': 1, 'label': 1, 'start_frame': 2, 'end_frame': 3}
+[PASS] double-repeat-pairs interval[2] well-formed -- {'target_position': 2, 'label': 2, 'start_frame': 3, 'end_frame': 4}
+[PASS] double-repeat-pairs interval[2] ordered -- {'target_position': 2, 'label': 2, 'start_frame': 3, 'end_frame': 4}
+[PASS] double-repeat-pairs interval[3] well-formed -- {'target_position': 3, 'label': 2, 'start_frame': 5, 'end_frame': 6}
+[PASS] double-repeat-pairs interval[3] ordered -- {'target_position': 3, 'label': 2, 'start_frame': 5, 'end_frame': 6}
+[PASS] double-repeat-pairs windows <=64 frames -- [6]
+[PASS] double-repeat-pairs alignment peak <=128KiB -- 1212 B
+[PASS] double-repeat-pairs acoustic peak >0
+[PASS] double-repeat-pairs head calls formula -- 1 vs 1
+[PASS] double-repeat-pairs recomputed frames formula -- 0 vs 0
+[PASS] repeat-many-chunks legal
+[PASS] repeat-many-chunks score vs full Viterbi <=1e-6 -- stream=-23.201113580509315 ref=-23.201113580509315 diff=0.000e+00
+[PASS] repeat-many-chunks intervals identical -- stream=[{'target_position': 0, 'label': 4, 'start_frame': 1, 'end_frame': 4}, {'target_position': 1, 'label': 4, 'start_frame': 5, 'end_frame': 7}, {'target_position': 2, 'label': 5, 'start_frame': 7, 'end_frame': 9}, {'target_position': 3, 'label': 5, 'start_frame': 10, 'end_frame': 11}, {'target_position': 4, 'label': 4, 'start_frame': 11, 'end_frame': 12}] ref=[{'target_position': 0, 'label': 4, 'start_frame': 1, 'end_frame': 4}, {'target_position': 1, 'label': 4, 'start_frame': 5, 'end_frame': 7}, {'target_position': 2, 'label': 5, 'start_frame': 7, 'end_frame': 9}, {'target_position': 3, 'label': 5, 'start_frame': 10, 'end_frame': 11}, {'target_position': 4, 'label': 4, 'start_frame': 11, 'end_frame': 12}]
+[PASS] repeat-many-chunks full state path identical -- mismatch frames=[]
+[PASS] repeat-many-chunks interval[0] well-formed -- {'target_position': 0, 'label': 4, 'start_frame': 1, 'end_frame': 4}
+[PASS] repeat-many-chunks interval[0] ordered -- {'target_position': 0, 'label': 4, 'start_frame': 1, 'end_frame': 4}
+[PASS] repeat-many-chunks interval[1] well-formed -- {'target_position': 1, 'label': 4, 'start_frame': 5, 'end_frame': 7}
+[PASS] repeat-many-chunks interval[1] ordered -- {'target_position': 1, 'label': 4, 'start_frame': 5, 'end_frame': 7}
+[PASS] repeat-many-chunks interval[2] well-formed -- {'target_position': 2, 'label': 5, 'start_frame': 7, 'end_frame': 9}
+[PASS] repeat-many-chunks interval[2] ordered -- {'target_position': 2, 'label': 5, 'start_frame': 7, 'end_frame': 9}
+[PASS] repeat-many-chunks interval[3] well-formed -- {'target_position': 3, 'label': 5, 'start_frame': 10, 'end_frame': 11}
+[PASS] repeat-many-chunks interval[3] ordered -- {'target_position': 3, 'label': 5, 'start_frame': 10, 'end_frame': 11}
+[PASS] repeat-many-chunks interval[4] well-formed -- {'target_position': 4, 'label': 4, 'start_frame': 11, 'end_frame': 12}
+[PASS] repeat-many-chunks interval[4] ordered -- {'target_position': 4, 'label': 4, 'start_frame': 11, 'end_frame': 12}
+[PASS] repeat-many-chunks windows <=64 frames -- [12]
+[PASS] repeat-many-chunks alignment peak <=128KiB -- 2608 B
+[PASS] repeat-many-chunks acoustic peak >0
+[PASS] repeat-many-chunks head calls formula -- 1 vs 1
+[PASS] repeat-many-chunks recomputed frames formula -- 0 vs 0
+[PASS] exactly-64-frames-single-window legal
+[PASS] exactly-64-frames-single-window score vs full Viterbi <=1e-6 -- stream=-130.85572947178775 ref=-130.85572947178775 diff=0.000e+00
+[PASS] exactly-64-frames-single-window intervals identical -- stream=[{'target_position': 0, 'label': 1, 'start_frame': 3, 'end_frame': 5}, {'target_position': 1, 'label': 2, 'start_frame': 6, 'end_frame': 17}, {'target_position': 2, 'label': 3, 'start_frame': 27, 'end_frame': 30}, {'target_position': 3, 'label': 2, 'start_frame': 35, 'end_frame': 41}, {'target_position': 4, 'label': 1, 'start_frame': 56, 'end_frame': 60}] ref=[{'target_position': 0, 'label': 1, 'start_frame': 3, 'end_frame': 5}, {'target_position': 1, 'label': 2, 'start_frame': 6, 'end_frame': 17}, {'target_position': 2, 'label': 3, 'start_frame': 27, 'end_frame': 30}, {'target_position': 3, 'label': 2, 'start_frame': 35, 'end_frame': 41}, {'target_position': 4, 'label': 1, 'start_frame': 56, 'end_frame': 60}]
+[PASS] exactly-64-frames-single-window full state path identical -- mismatch frames=[]
+[PASS] exactly-64-frames-single-window interval[0] well-formed -- {'target_position': 0, 'label': 1, 'start_frame': 3, 'end_frame': 5}
+[PASS] exactly-64-frames-single-window interval[0] ordered -- {'target_position': 0, 'label': 1, 'start_frame': 3, 'end_frame': 5}
+[PASS] exactly-64-frames-single-window interval[1] well-formed -- {'target_position': 1, 'label': 2, 'start_frame': 6, 'end_frame': 17}
+[PASS] exactly-64-frames-single-window interval[1] ordered -- {'target_position': 1, 'label': 2, 'start_frame': 6, 'end_frame': 17}
+[PASS] exactly-64-frames-single-window interval[2] well-formed -- {'target_position': 2, 'label': 3, 'start_frame': 27, 'end_frame': 30}
+[PASS] exactly-64-frames-single-window interval[2] ordered -- {'target_position': 2, 'label': 3, 'start_frame': 27, 'end_frame': 30}
+[PASS] exactly-64-frames-single-window interval[3] well-formed -- {'target_position': 3, 'label': 2, 'start_frame': 35, 'end_frame': 41}
+[PASS] exactly-64-frames-single-window interval[3] ordered -- {'target_position': 3, 'label': 2, 'start_frame': 35, 'end_frame': 41}
+[PASS] exactly-64-frames-single-window interval[4] well-formed -- {'target_position': 4, 'label': 1, 'start_frame': 56, 'end_frame': 60}
+[PASS] exactly-64-frames-single-window interval[4] ordered -- {'target_position': 4, 'label': 1, 'start_frame': 56, 'end_frame': 60}
+[PASS] exactly-64-frames-single-window windows <=64 frames -- [64]
+[PASS] exactly-64-frames-single-window alignment peak <=128KiB -- 12384 B
+[PASS] exactly-64-frames-single-window acoustic peak >0
+[PASS] exactly-64-frames-single-window head calls formula -- 1 vs 1
+[PASS] exactly-64-frames-single-window recomputed frames formula -- 0 vs 0
+[PASS] 65-frames-two-windows legal
+[PASS] 65-frames-two-windows score vs full Viterbi <=1e-6 -- stream=-131.69784505985962 ref=-131.69784505985962 diff=0.000e+00
+[PASS] 65-frames-two-windows intervals identical -- stream=[{'target_position': 0, 'label': 1, 'start_frame': 4, 'end_frame': 5}, {'target_position': 1, 'label': 2, 'start_frame': 9, 'end_frame': 11}, {'target_position': 2, 'label': 3, 'start_frame': 26, 'end_frame': 38}, {'target_position': 3, 'label': 2, 'start_frame': 50, 'end_frame': 56}, {'target_position': 4, 'label': 1, 'start_frame': 61, 'end_frame': 63}] ref=[{'target_position': 0, 'label': 1, 'start_frame': 4, 'end_frame': 5}, {'target_position': 1, 'label': 2, 'start_frame': 9, 'end_frame': 11}, {'target_position': 2, 'label': 3, 'start_frame': 26, 'end_frame': 38}, {'target_position': 3, 'label': 2, 'start_frame': 50, 'end_frame': 56}, {'target_position': 4, 'label': 1, 'start_frame': 61, 'end_frame': 63}]
+[PASS] 65-frames-two-windows full state path identical -- mismatch frames=[]
+[PASS] 65-frames-two-windows interval[0] well-formed -- {'target_position': 0, 'label': 1, 'start_frame': 4, 'end_frame': 5}
+[PASS] 65-frames-two-windows interval[0] ordered -- {'target_position': 0, 'label': 1, 'start_frame': 4, 'end_frame': 5}
+[PASS] 65-frames-two-windows interval[1] well-formed -- {'target_position': 1, 'label': 2, 'start_frame': 9, 'end_frame': 11}
+[PASS] 65-frames-two-windows interval[1] ordered -- {'target_position': 1, 'label': 2, 'start_frame': 9, 'end_frame': 11}
+[PASS] 65-frames-two-windows interval[2] well-formed -- {'target_position': 2, 'label': 3, 'start_frame': 26, 'end_frame': 38}
+[PASS] 65-frames-two-windows interval[2] ordered -- {'target_position': 2, 'label': 3, 'start_frame': 26, 'end_frame': 38}
+[PASS] 65-frames-two-windows interval[3] well-formed -- {'target_position': 3, 'label': 2, 'start_frame': 50, 'end_frame': 56}
+[PASS] 65-frames-two-windows interval[3] ordered -- {'target_position': 3, 'label': 2, 'start_frame': 50, 'end_frame': 56}
+[PASS] 65-frames-two-windows interval[4] well-formed -- {'target_position': 4, 'label': 1, 'start_frame': 61, 'end_frame': 63}
+[PASS] 65-frames-two-windows interval[4] ordered -- {'target_position': 4, 'label': 1, 'start_frame': 61, 'end_frame': 63}
+[PASS] 65-frames-two-windows windows <=64 frames -- [64, 1]
+[PASS] 65-frames-two-windows alignment peak <=128KiB -- 12473 B
+[PASS] 65-frames-two-windows acoustic peak >0
+[PASS] 65-frames-two-windows head calls formula -- 4 vs 4
+[PASS] 65-frames-two-windows recomputed frames formula -- 65 vs 65
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 legal
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 score vs full Viterbi <=1e-6 -- stream=-63.26529717882935 ref=-63.26529717882935 diff=0.000e+00
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 intervals identical -- stream=[{'target_position': 0, 'label': 8, 'start_frame': 3, 'end_frame': 6}, {'target_position': 1, 'label': 6, 'start_frame': 12, 'end_frame': 17}, {'target_position': 2, 'label': 2, 'start_frame': 18, 'end_frame': 19}, {'target_position': 3, 'label': 6, 'start_frame': 22, 'end_frame': 23}, {'target_position': 4, 'label': 2, 'start_frame': 27, 'end_frame': 28}, {'target_position': 5, 'label': 8, 'start_frame': 30, 'end_frame': 33}] ref=[{'target_position': 0, 'label': 8, 'start_frame': 3, 'end_frame': 6}, {'target_position': 1, 'label': 6, 'start_frame': 12, 'end_frame': 17}, {'target_position': 2, 'label': 2, 'start_frame': 18, 'end_frame': 19}, {'target_position': 3, 'label': 6, 'start_frame': 22, 'end_frame': 23}, {'target_position': 4, 'label': 2, 'start_frame': 27, 'end_frame': 28}, {'target_position': 5, 'label': 8, 'start_frame': 30, 'end_frame': 33}]
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 full state path identical -- mismatch frames=[]
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[0] well-formed -- {'target_position': 0, 'label': 8, 'start_frame': 3, 'end_frame': 6}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[0] ordered -- {'target_position': 0, 'label': 8, 'start_frame': 3, 'end_frame': 6}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[1] well-formed -- {'target_position': 1, 'label': 6, 'start_frame': 12, 'end_frame': 17}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[1] ordered -- {'target_position': 1, 'label': 6, 'start_frame': 12, 'end_frame': 17}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[2] well-formed -- {'target_position': 2, 'label': 2, 'start_frame': 18, 'end_frame': 19}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[2] ordered -- {'target_position': 2, 'label': 2, 'start_frame': 18, 'end_frame': 19}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[3] well-formed -- {'target_position': 3, 'label': 6, 'start_frame': 22, 'end_frame': 23}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[3] ordered -- {'target_position': 3, 'label': 6, 'start_frame': 22, 'end_frame': 23}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[4] well-formed -- {'target_position': 4, 'label': 2, 'start_frame': 27, 'end_frame': 28}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[4] ordered -- {'target_position': 4, 'label': 2, 'start_frame': 27, 'end_frame': 28}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[5] well-formed -- {'target_position': 5, 'label': 8, 'start_frame': 30, 'end_frame': 33}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 interval[5] ordered -- {'target_position': 5, 'label': 8, 'start_frame': 30, 'end_frame': 33}
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 windows <=64 frames -- [34]
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 alignment peak <=128KiB -- 7964 B
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 acoustic peak >0
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 head calls formula -- 1 vs 1
+[PASS] random-0 tgt=[8, 6, 2, 6, 2, 8] T=34 recomputed frames formula -- 0 vs 0
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 legal
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 score vs full Viterbi <=1e-6 -- stream=-216.64422185259647 ref=-216.64422185259647 diff=0.000e+00
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 intervals identical -- stream=[{'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 5}, {'target_position': 1, 'label': 2, 'start_frame': 7, 'end_frame': 17}, {'target_position': 2, 'label': 1, 'start_frame': 18, 'end_frame': 20}, {'target_position': 3, 'label': 5, 'start_frame': 22, 'end_frame': 104}] ref=[{'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 5}, {'target_position': 1, 'label': 2, 'start_frame': 7, 'end_frame': 17}, {'target_position': 2, 'label': 1, 'start_frame': 18, 'end_frame': 20}, {'target_position': 3, 'label': 5, 'start_frame': 22, 'end_frame': 104}]
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 full state path identical -- mismatch frames=[]
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 interval[0] well-formed -- {'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 5}
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 interval[0] ordered -- {'target_position': 0, 'label': 1, 'start_frame': 0, 'end_frame': 5}
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 interval[1] well-formed -- {'target_position': 1, 'label': 2, 'start_frame': 7, 'end_frame': 17}
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 interval[1] ordered -- {'target_position': 1, 'label': 2, 'start_frame': 7, 'end_frame': 17}
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 interval[2] well-formed -- {'target_position': 2, 'label': 1, 'start_frame': 18, 'end_frame': 20}
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 interval[2] ordered -- {'target_position': 2, 'label': 1, 'start_frame': 18, 'end_frame': 20}
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 interval[3] well-formed -- {'target_position': 3, 'label': 5, 'start_frame': 22, 'end_frame': 104}
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 interval[3] ordered -- {'target_position': 3, 'label': 5, 'start_frame': 22, 'end_frame': 104}
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 windows <=64 frames -- [64, 40]
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 alignment peak <=128KiB -- 10256 B
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 acoustic peak >0
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 head calls formula -- 4 vs 4
+[PASS] random-1 tgt=[1, 2, 1, 5] T=104 recomputed frames formula -- 104 vs 104
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 legal
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 score vs full Viterbi <=1e-6 -- stream=-325.301446587584 ref=-325.301446587584 diff=0.000e+00
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 intervals identical -- stream=[{'target_position': 0, 'label': 6, 'start_frame': 13, 'end_frame': 25}, {'target_position': 1, 'label': 1, 'start_frame': 35, 'end_frame': 68}, {'target_position': 2, 'label': 5, 'start_frame': 70, 'end_frame': 71}, {'target_position': 3, 'label': 1, 'start_frame': 72, 'end_frame': 83}, {'target_position': 4, 'label': 2, 'start_frame': 88, 'end_frame': 94}, {'target_position': 5, 'label': 1, 'start_frame': 98, 'end_frame': 140}] ref=[{'target_position': 0, 'label': 6, 'start_frame': 13, 'end_frame': 25}, {'target_position': 1, 'label': 1, 'start_frame': 35, 'end_frame': 68}, {'target_position': 2, 'label': 5, 'start_frame': 70, 'end_frame': 71}, {'target_position': 3, 'label': 1, 'start_frame': 72, 'end_frame': 83}, {'target_position': 4, 'label': 2, 'start_frame': 88, 'end_frame': 94}, {'target_position': 5, 'label': 1, 'start_frame': 98, 'end_frame': 140}]
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 full state path identical -- mismatch frames=[]
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[0] well-formed -- {'target_position': 0, 'label': 6, 'start_frame': 13, 'end_frame': 25}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[0] ordered -- {'target_position': 0, 'label': 6, 'start_frame': 13, 'end_frame': 25}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[1] well-formed -- {'target_position': 1, 'label': 1, 'start_frame': 35, 'end_frame': 68}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[1] ordered -- {'target_position': 1, 'label': 1, 'start_frame': 35, 'end_frame': 68}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[2] well-formed -- {'target_position': 2, 'label': 5, 'start_frame': 70, 'end_frame': 71}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[2] ordered -- {'target_position': 2, 'label': 5, 'start_frame': 70, 'end_frame': 71}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[3] well-formed -- {'target_position': 3, 'label': 1, 'start_frame': 72, 'end_frame': 83}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[3] ordered -- {'target_position': 3, 'label': 1, 'start_frame': 72, 'end_frame': 83}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[4] well-formed -- {'target_position': 4, 'label': 2, 'start_frame': 88, 'end_frame': 94}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[4] ordered -- {'target_position': 4, 'label': 2, 'start_frame': 88, 'end_frame': 94}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[5] well-formed -- {'target_position': 5, 'label': 1, 'start_frame': 98, 'end_frame': 140}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 interval[5] ordered -- {'target_position': 5, 'label': 1, 'start_frame': 98, 'end_frame': 140}
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 windows <=64 frames -- [64, 64, 20]
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 alignment peak <=128KiB -- 14916 B
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 acoustic peak >0
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 head calls formula -- 6 vs 6
+[PASS] random-2 tgt=[6, 1, 5, 1, 2, 1] T=148 recomputed frames formula -- 148 vs 148
+[PASS] random-3 tgt=[2] T=42 legal
+[PASS] random-3 tgt=[2] T=42 score vs full Viterbi <=1e-6 -- stream=-80.06589713696545 ref=-80.06589713696545 diff=0.000e+00
+[PASS] random-3 tgt=[2] T=42 intervals identical -- stream=[{'target_position': 0, 'label': 2, 'start_frame': 21, 'end_frame': 36}] ref=[{'target_position': 0, 'label': 2, 'start_frame': 21, 'end_frame': 36}]
+[PASS] random-3 tgt=[2] T=42 full state path identical -- mismatch frames=[]
+[PASS] random-3 tgt=[2] T=42 interval[0] well-formed -- {'target_position': 0, 'label': 2, 'start_frame': 21, 'end_frame': 36}
+[PASS] random-3 tgt=[2] T=42 interval[0] ordered -- {'target_position': 0, 'label': 2, 'start_frame': 21, 'end_frame': 36}
+[PASS] random-3 tgt=[2] T=42 windows <=64 frames -- [42]
+[PASS] random-3 tgt=[2] T=42 alignment peak <=128KiB -- 2280 B
+[PASS] random-3 tgt=[2] T=42 acoustic peak >0
+[PASS] random-3 tgt=[2] T=42 head calls formula -- 1 vs 1
+[PASS] random-3 tgt=[2] T=42 recomputed frames formula -- 0 vs 0
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 legal
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 score vs full Viterbi <=1e-6 -- stream=-24.005065750880924 ref=-24.005065750880924 diff=0.000e+00
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 intervals identical -- stream=[{'target_position': 0, 'label': 4, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 5, 'start_frame': 1, 'end_frame': 2}, {'target_position': 2, 'label': 5, 'start_frame': 3, 'end_frame': 4}, {'target_position': 3, 'label': 3, 'start_frame': 4, 'end_frame': 8}, {'target_position': 4, 'label': 1, 'start_frame': 8, 'end_frame': 11}] ref=[{'target_position': 0, 'label': 4, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 5, 'start_frame': 1, 'end_frame': 2}, {'target_position': 2, 'label': 5, 'start_frame': 3, 'end_frame': 4}, {'target_position': 3, 'label': 3, 'start_frame': 4, 'end_frame': 8}, {'target_position': 4, 'label': 1, 'start_frame': 8, 'end_frame': 11}]
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 full state path identical -- mismatch frames=[]
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 interval[0] well-formed -- {'target_position': 0, 'label': 4, 'start_frame': 0, 'end_frame': 1}
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 interval[0] ordered -- {'target_position': 0, 'label': 4, 'start_frame': 0, 'end_frame': 1}
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 interval[1] well-formed -- {'target_position': 1, 'label': 5, 'start_frame': 1, 'end_frame': 2}
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 interval[1] ordered -- {'target_position': 1, 'label': 5, 'start_frame': 1, 'end_frame': 2}
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 interval[2] well-formed -- {'target_position': 2, 'label': 5, 'start_frame': 3, 'end_frame': 4}
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 interval[2] ordered -- {'target_position': 2, 'label': 5, 'start_frame': 3, 'end_frame': 4}
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 interval[3] well-formed -- {'target_position': 3, 'label': 3, 'start_frame': 4, 'end_frame': 8}
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 interval[3] ordered -- {'target_position': 3, 'label': 3, 'start_frame': 4, 'end_frame': 8}
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 interval[4] well-formed -- {'target_position': 4, 'label': 1, 'start_frame': 8, 'end_frame': 11}
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 interval[4] ordered -- {'target_position': 4, 'label': 1, 'start_frame': 8, 'end_frame': 11}
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 windows <=64 frames -- [11]
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 alignment peak <=128KiB -- 2420 B
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 acoustic peak >0
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 head calls formula -- 1 vs 1
+[PASS] random-4 tgt=[4, 5, 5, 3, 1] T=11 recomputed frames formula -- 0 vs 0
+[PASS] random-5 tgt=[3, 7, 1] T=6 legal
+[PASS] random-5 tgt=[3, 7, 1] T=6 score vs full Viterbi <=1e-6 -- stream=-12.559871803990031 ref=-12.559871803990031 diff=0.000e+00
+[PASS] random-5 tgt=[3, 7, 1] T=6 intervals identical -- stream=[{'target_position': 0, 'label': 3, 'start_frame': 0, 'end_frame': 2}, {'target_position': 1, 'label': 7, 'start_frame': 2, 'end_frame': 3}, {'target_position': 2, 'label': 1, 'start_frame': 5, 'end_frame': 6}] ref=[{'target_position': 0, 'label': 3, 'start_frame': 0, 'end_frame': 2}, {'target_position': 1, 'label': 7, 'start_frame': 2, 'end_frame': 3}, {'target_position': 2, 'label': 1, 'start_frame': 5, 'end_frame': 6}]
+[PASS] random-5 tgt=[3, 7, 1] T=6 full state path identical -- mismatch frames=[]
+[PASS] random-5 tgt=[3, 7, 1] T=6 interval[0] well-formed -- {'target_position': 0, 'label': 3, 'start_frame': 0, 'end_frame': 2}
+[PASS] random-5 tgt=[3, 7, 1] T=6 interval[0] ordered -- {'target_position': 0, 'label': 3, 'start_frame': 0, 'end_frame': 2}
+[PASS] random-5 tgt=[3, 7, 1] T=6 interval[1] well-formed -- {'target_position': 1, 'label': 7, 'start_frame': 2, 'end_frame': 3}
+[PASS] random-5 tgt=[3, 7, 1] T=6 interval[1] ordered -- {'target_position': 1, 'label': 7, 'start_frame': 2, 'end_frame': 3}
+[PASS] random-5 tgt=[3, 7, 1] T=6 interval[2] well-formed -- {'target_position': 2, 'label': 1, 'start_frame': 5, 'end_frame': 6}
+[PASS] random-5 tgt=[3, 7, 1] T=6 interval[2] ordered -- {'target_position': 2, 'label': 1, 'start_frame': 5, 'end_frame': 6}
+[PASS] random-5 tgt=[3, 7, 1] T=6 windows <=64 frames -- [6]
+[PASS] random-5 tgt=[3, 7, 1] T=6 alignment peak <=128KiB -- 944 B
+[PASS] random-5 tgt=[3, 7, 1] T=6 acoustic peak >0
+[PASS] random-5 tgt=[3, 7, 1] T=6 head calls formula -- 1 vs 1
+[PASS] random-5 tgt=[3, 7, 1] T=6 recomputed frames formula -- 0 vs 0
+[PASS] random-6 tgt=[6] T=116 legal
+[PASS] random-6 tgt=[6] T=116 score vs full Viterbi <=1e-6 -- stream=-242.41443480367303 ref=-242.41443480367303 diff=0.000e+00
+[PASS] random-6 tgt=[6] T=116 intervals identical -- stream=[{'target_position': 0, 'label': 6, 'start_frame': 23, 'end_frame': 110}] ref=[{'target_position': 0, 'label': 6, 'start_frame': 23, 'end_frame': 110}]
+[PASS] random-6 tgt=[6] T=116 full state path identical -- mismatch frames=[]
+[PASS] random-6 tgt=[6] T=116 interval[0] well-formed -- {'target_position': 0, 'label': 6, 'start_frame': 23, 'end_frame': 110}
+[PASS] random-6 tgt=[6] T=116 interval[0] ordered -- {'target_position': 0, 'label': 6, 'start_frame': 23, 'end_frame': 110}
+[PASS] random-6 tgt=[6] T=116 windows <=64 frames -- [64, 52]
+[PASS] random-6 tgt=[6] T=116 alignment peak <=128KiB -- 3500 B
+[PASS] random-6 tgt=[6] T=116 acoustic peak >0
+[PASS] random-6 tgt=[6] T=116 head calls formula -- 4 vs 4
+[PASS] random-6 tgt=[6] T=116 recomputed frames formula -- 116 vs 116
+[PASS] random-7 tgt=[2, 2] T=93 legal
+[PASS] random-7 tgt=[2, 2] T=93 score vs full Viterbi <=1e-6 -- stream=-211.89568606432334 ref=-211.89568606432334 diff=0.000e+00
+[PASS] random-7 tgt=[2, 2] T=93 intervals identical -- stream=[{'target_position': 0, 'label': 2, 'start_frame': 9, 'end_frame': 35}, {'target_position': 1, 'label': 2, 'start_frame': 70, 'end_frame': 93}] ref=[{'target_position': 0, 'label': 2, 'start_frame': 9, 'end_frame': 35}, {'target_position': 1, 'label': 2, 'start_frame': 70, 'end_frame': 93}]
+[PASS] random-7 tgt=[2, 2] T=93 full state path identical -- mismatch frames=[]
+[PASS] random-7 tgt=[2, 2] T=93 interval[0] well-formed -- {'target_position': 0, 'label': 2, 'start_frame': 9, 'end_frame': 35}
+[PASS] random-7 tgt=[2, 2] T=93 interval[0] ordered -- {'target_position': 0, 'label': 2, 'start_frame': 9, 'end_frame': 35}
+[PASS] random-7 tgt=[2, 2] T=93 interval[1] well-formed -- {'target_position': 1, 'label': 2, 'start_frame': 70, 'end_frame': 93}
+[PASS] random-7 tgt=[2, 2] T=93 interval[1] ordered -- {'target_position': 1, 'label': 2, 'start_frame': 70, 'end_frame': 93}
+[PASS] random-7 tgt=[2, 2] T=93 windows <=64 frames -- [64, 29]
+[PASS] random-7 tgt=[2, 2] T=93 alignment peak <=128KiB -- 5733 B
+[PASS] random-7 tgt=[2, 2] T=93 acoustic peak >0
+[PASS] random-7 tgt=[2, 2] T=93 head calls formula -- 4 vs 4
+[PASS] random-7 tgt=[2, 2] T=93 recomputed frames formula -- 93 vs 93
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 legal
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 score vs full Viterbi <=1e-6 -- stream=-284.6874456764097 ref=-284.6874456764097 diff=0.000e+00
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 intervals identical -- stream=[{'target_position': 0, 'label': 5, 'start_frame': 0, 'end_frame': 47}, {'target_position': 1, 'label': 6, 'start_frame': 59, 'end_frame': 101}, {'target_position': 2, 'label': 10, 'start_frame': 108, 'end_frame': 110}, {'target_position': 3, 'label': 3, 'start_frame': 110, 'end_frame': 111}, {'target_position': 4, 'label': 10, 'start_frame': 112, 'end_frame': 113}, {'target_position': 5, 'label': 9, 'start_frame': 114, 'end_frame': 117}, {'target_position': 6, 'label': 2, 'start_frame': 118, 'end_frame': 120}, {'target_position': 7, 'label': 10, 'start_frame': 123, 'end_frame': 125}] ref=[{'target_position': 0, 'label': 5, 'start_frame': 0, 'end_frame': 47}, {'target_position': 1, 'label': 6, 'start_frame': 59, 'end_frame': 101}, {'target_position': 2, 'label': 10, 'start_frame': 108, 'end_frame': 110}, {'target_position': 3, 'label': 3, 'start_frame': 110, 'end_frame': 111}, {'target_position': 4, 'label': 10, 'start_frame': 112, 'end_frame': 113}, {'target_position': 5, 'label': 9, 'start_frame': 114, 'end_frame': 117}, {'target_position': 6, 'label': 2, 'start_frame': 118, 'end_frame': 120}, {'target_position': 7, 'label': 10, 'start_frame': 123, 'end_frame': 125}]
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 full state path identical -- mismatch frames=[]
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[0] well-formed -- {'target_position': 0, 'label': 5, 'start_frame': 0, 'end_frame': 47}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[0] ordered -- {'target_position': 0, 'label': 5, 'start_frame': 0, 'end_frame': 47}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[1] well-formed -- {'target_position': 1, 'label': 6, 'start_frame': 59, 'end_frame': 101}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[1] ordered -- {'target_position': 1, 'label': 6, 'start_frame': 59, 'end_frame': 101}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[2] well-formed -- {'target_position': 2, 'label': 10, 'start_frame': 108, 'end_frame': 110}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[2] ordered -- {'target_position': 2, 'label': 10, 'start_frame': 108, 'end_frame': 110}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[3] well-formed -- {'target_position': 3, 'label': 3, 'start_frame': 110, 'end_frame': 111}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[3] ordered -- {'target_position': 3, 'label': 3, 'start_frame': 110, 'end_frame': 111}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[4] well-formed -- {'target_position': 4, 'label': 10, 'start_frame': 112, 'end_frame': 113}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[4] ordered -- {'target_position': 4, 'label': 10, 'start_frame': 112, 'end_frame': 113}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[5] well-formed -- {'target_position': 5, 'label': 9, 'start_frame': 114, 'end_frame': 117}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[5] ordered -- {'target_position': 5, 'label': 9, 'start_frame': 114, 'end_frame': 117}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[6] well-formed -- {'target_position': 6, 'label': 2, 'start_frame': 118, 'end_frame': 120}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[6] ordered -- {'target_position': 6, 'label': 2, 'start_frame': 118, 'end_frame': 120}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[7] well-formed -- {'target_position': 7, 'label': 10, 'start_frame': 123, 'end_frame': 125}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 interval[7] ordered -- {'target_position': 7, 'label': 10, 'start_frame': 123, 'end_frame': 125}
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 windows <=64 frames -- [64, 64]
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 alignment peak <=128KiB -- 19304 B
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 acoustic peak >0
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 head calls formula -- 4 vs 4
+[PASS] random-8 tgt=[5, 6, 10, 3, 10, 9, 2, 10] T=128 recomputed frames formula -- 128 vs 128
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 legal
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 score vs full Viterbi <=1e-6 -- stream=-243.4124189768668 ref=-243.4124189768668 diff=0.000e+00
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 intervals identical -- stream=[{'target_position': 0, 'label': 4, 'start_frame': 1, 'end_frame': 23}, {'target_position': 1, 'label': 2, 'start_frame': 31, 'end_frame': 38}, {'target_position': 2, 'label': 6, 'start_frame': 72, 'end_frame': 94}, {'target_position': 3, 'label': 1, 'start_frame': 96, 'end_frame': 101}, {'target_position': 4, 'label': 3, 'start_frame': 112, 'end_frame': 118}, {'target_position': 5, 'label': 2, 'start_frame': 120, 'end_frame': 123}] ref=[{'target_position': 0, 'label': 4, 'start_frame': 1, 'end_frame': 23}, {'target_position': 1, 'label': 2, 'start_frame': 31, 'end_frame': 38}, {'target_position': 2, 'label': 6, 'start_frame': 72, 'end_frame': 94}, {'target_position': 3, 'label': 1, 'start_frame': 96, 'end_frame': 101}, {'target_position': 4, 'label': 3, 'start_frame': 112, 'end_frame': 118}, {'target_position': 5, 'label': 2, 'start_frame': 120, 'end_frame': 123}]
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 full state path identical -- mismatch frames=[]
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[0] well-formed -- {'target_position': 0, 'label': 4, 'start_frame': 1, 'end_frame': 23}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[0] ordered -- {'target_position': 0, 'label': 4, 'start_frame': 1, 'end_frame': 23}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[1] well-formed -- {'target_position': 1, 'label': 2, 'start_frame': 31, 'end_frame': 38}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[1] ordered -- {'target_position': 1, 'label': 2, 'start_frame': 31, 'end_frame': 38}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[2] well-formed -- {'target_position': 2, 'label': 6, 'start_frame': 72, 'end_frame': 94}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[2] ordered -- {'target_position': 2, 'label': 6, 'start_frame': 72, 'end_frame': 94}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[3] well-formed -- {'target_position': 3, 'label': 1, 'start_frame': 96, 'end_frame': 101}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[3] ordered -- {'target_position': 3, 'label': 1, 'start_frame': 96, 'end_frame': 101}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[4] well-formed -- {'target_position': 4, 'label': 3, 'start_frame': 112, 'end_frame': 118}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[4] ordered -- {'target_position': 4, 'label': 3, 'start_frame': 112, 'end_frame': 118}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[5] well-formed -- {'target_position': 5, 'label': 2, 'start_frame': 120, 'end_frame': 123}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 interval[5] ordered -- {'target_position': 5, 'label': 2, 'start_frame': 120, 'end_frame': 123}
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 windows <=64 frames -- [64, 59]
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 alignment peak <=128KiB -- 14787 B
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 acoustic peak >0
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 head calls formula -- 4 vs 4
+[PASS] random-9 tgt=[4, 2, 6, 1, 3, 2] T=123 recomputed frames formula -- 123 vs 123
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 legal
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 score vs full Viterbi <=1e-6 -- stream=-442.3235632931187 ref=-442.3235632931187 diff=0.000e+00
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 intervals identical -- stream=[{'target_position': 0, 'label': 10, 'start_frame': 4, 'end_frame': 9}, {'target_position': 1, 'label': 3, 'start_frame': 14, 'end_frame': 23}, {'target_position': 2, 'label': 9, 'start_frame': 25, 'end_frame': 68}, {'target_position': 3, 'label': 4, 'start_frame': 68, 'end_frame': 179}, {'target_position': 4, 'label': 9, 'start_frame': 179, 'end_frame': 180}, {'target_position': 5, 'label': 5, 'start_frame': 180, 'end_frame': 181}, {'target_position': 6, 'label': 5, 'start_frame': 182, 'end_frame': 185}] ref=[{'target_position': 0, 'label': 10, 'start_frame': 4, 'end_frame': 9}, {'target_position': 1, 'label': 3, 'start_frame': 14, 'end_frame': 23}, {'target_position': 2, 'label': 9, 'start_frame': 25, 'end_frame': 68}, {'target_position': 3, 'label': 4, 'start_frame': 68, 'end_frame': 179}, {'target_position': 4, 'label': 9, 'start_frame': 179, 'end_frame': 180}, {'target_position': 5, 'label': 5, 'start_frame': 180, 'end_frame': 181}, {'target_position': 6, 'label': 5, 'start_frame': 182, 'end_frame': 185}]
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 full state path identical -- mismatch frames=[]
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[0] well-formed -- {'target_position': 0, 'label': 10, 'start_frame': 4, 'end_frame': 9}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[0] ordered -- {'target_position': 0, 'label': 10, 'start_frame': 4, 'end_frame': 9}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[1] well-formed -- {'target_position': 1, 'label': 3, 'start_frame': 14, 'end_frame': 23}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[1] ordered -- {'target_position': 1, 'label': 3, 'start_frame': 14, 'end_frame': 23}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[2] well-formed -- {'target_position': 2, 'label': 9, 'start_frame': 25, 'end_frame': 68}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[2] ordered -- {'target_position': 2, 'label': 9, 'start_frame': 25, 'end_frame': 68}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[3] well-formed -- {'target_position': 3, 'label': 4, 'start_frame': 68, 'end_frame': 179}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[3] ordered -- {'target_position': 3, 'label': 4, 'start_frame': 68, 'end_frame': 179}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[4] well-formed -- {'target_position': 4, 'label': 9, 'start_frame': 179, 'end_frame': 180}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[4] ordered -- {'target_position': 4, 'label': 9, 'start_frame': 179, 'end_frame': 180}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[5] well-formed -- {'target_position': 5, 'label': 5, 'start_frame': 180, 'end_frame': 181}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[5] ordered -- {'target_position': 5, 'label': 5, 'start_frame': 180, 'end_frame': 181}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[6] well-formed -- {'target_position': 6, 'label': 5, 'start_frame': 182, 'end_frame': 185}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 interval[6] ordered -- {'target_position': 6, 'label': 5, 'start_frame': 182, 'end_frame': 185}
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 windows <=64 frames -- [64, 64, 59]
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 alignment peak <=128KiB -- 17227 B
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 acoustic peak >0
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 head calls formula -- 6 vs 6
+[PASS] random-10 tgt=[10, 3, 9, 4, 9, 5, 5] T=187 recomputed frames formula -- 187 vs 187
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 legal
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 score vs full Viterbi <=1e-6 -- stream=-159.80102865693945 ref=-159.80102865693945 diff=0.000e+00
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 intervals identical -- stream=[{'target_position': 0, 'label': 2, 'start_frame': 9, 'end_frame': 11}, {'target_position': 1, 'label': 8, 'start_frame': 17, 'end_frame': 18}, {'target_position': 2, 'label': 9, 'start_frame': 28, 'end_frame': 29}, {'target_position': 3, 'label': 1, 'start_frame': 36, 'end_frame': 40}, {'target_position': 4, 'label': 4, 'start_frame': 42, 'end_frame': 49}, {'target_position': 5, 'label': 8, 'start_frame': 67, 'end_frame': 70}, {'target_position': 6, 'label': 2, 'start_frame': 71, 'end_frame': 73}] ref=[{'target_position': 0, 'label': 2, 'start_frame': 9, 'end_frame': 11}, {'target_position': 1, 'label': 8, 'start_frame': 17, 'end_frame': 18}, {'target_position': 2, 'label': 9, 'start_frame': 28, 'end_frame': 29}, {'target_position': 3, 'label': 1, 'start_frame': 36, 'end_frame': 40}, {'target_position': 4, 'label': 4, 'start_frame': 42, 'end_frame': 49}, {'target_position': 5, 'label': 8, 'start_frame': 67, 'end_frame': 70}, {'target_position': 6, 'label': 2, 'start_frame': 71, 'end_frame': 73}]
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 full state path identical -- mismatch frames=[]
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[0] well-formed -- {'target_position': 0, 'label': 2, 'start_frame': 9, 'end_frame': 11}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[0] ordered -- {'target_position': 0, 'label': 2, 'start_frame': 9, 'end_frame': 11}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[1] well-formed -- {'target_position': 1, 'label': 8, 'start_frame': 17, 'end_frame': 18}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[1] ordered -- {'target_position': 1, 'label': 8, 'start_frame': 17, 'end_frame': 18}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[2] well-formed -- {'target_position': 2, 'label': 9, 'start_frame': 28, 'end_frame': 29}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[2] ordered -- {'target_position': 2, 'label': 9, 'start_frame': 28, 'end_frame': 29}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[3] well-formed -- {'target_position': 3, 'label': 1, 'start_frame': 36, 'end_frame': 40}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[3] ordered -- {'target_position': 3, 'label': 1, 'start_frame': 36, 'end_frame': 40}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[4] well-formed -- {'target_position': 4, 'label': 4, 'start_frame': 42, 'end_frame': 49}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[4] ordered -- {'target_position': 4, 'label': 4, 'start_frame': 42, 'end_frame': 49}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[5] well-formed -- {'target_position': 5, 'label': 8, 'start_frame': 67, 'end_frame': 70}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[5] ordered -- {'target_position': 5, 'label': 8, 'start_frame': 67, 'end_frame': 70}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[6] well-formed -- {'target_position': 6, 'label': 2, 'start_frame': 71, 'end_frame': 73}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 interval[6] ordered -- {'target_position': 6, 'label': 2, 'start_frame': 71, 'end_frame': 73}
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 windows <=64 frames -- [64, 9]
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 alignment peak <=128KiB -- 16993 B
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 acoustic peak >0
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 head calls formula -- 4 vs 4
+[PASS] random-11 tgt=[2, 8, 9, 1, 4, 8, 2] T=73 recomputed frames formula -- 73 vs 73
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 legal
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 score vs full Viterbi <=1e-6 -- stream=-113.56445187820522 ref=-113.56445187820522 diff=0.000e+00
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 intervals identical -- stream=[{'target_position': 0, 'label': 4, 'start_frame': 0, 'end_frame': 4}, {'target_position': 1, 'label': 3, 'start_frame': 4, 'end_frame': 17}, {'target_position': 2, 'label': 5, 'start_frame': 19, 'end_frame': 23}, {'target_position': 3, 'label': 6, 'start_frame': 34, 'end_frame': 37}, {'target_position': 4, 'label': 5, 'start_frame': 37, 'end_frame': 39}, {'target_position': 5, 'label': 8, 'start_frame': 45, 'end_frame': 53}] ref=[{'target_position': 0, 'label': 4, 'start_frame': 0, 'end_frame': 4}, {'target_position': 1, 'label': 3, 'start_frame': 4, 'end_frame': 17}, {'target_position': 2, 'label': 5, 'start_frame': 19, 'end_frame': 23}, {'target_position': 3, 'label': 6, 'start_frame': 34, 'end_frame': 37}, {'target_position': 4, 'label': 5, 'start_frame': 37, 'end_frame': 39}, {'target_position': 5, 'label': 8, 'start_frame': 45, 'end_frame': 53}]
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 full state path identical -- mismatch frames=[]
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[0] well-formed -- {'target_position': 0, 'label': 4, 'start_frame': 0, 'end_frame': 4}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[0] ordered -- {'target_position': 0, 'label': 4, 'start_frame': 0, 'end_frame': 4}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[1] well-formed -- {'target_position': 1, 'label': 3, 'start_frame': 4, 'end_frame': 17}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[1] ordered -- {'target_position': 1, 'label': 3, 'start_frame': 4, 'end_frame': 17}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[2] well-formed -- {'target_position': 2, 'label': 5, 'start_frame': 19, 'end_frame': 23}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[2] ordered -- {'target_position': 2, 'label': 5, 'start_frame': 19, 'end_frame': 23}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[3] well-formed -- {'target_position': 3, 'label': 6, 'start_frame': 34, 'end_frame': 37}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[3] ordered -- {'target_position': 3, 'label': 6, 'start_frame': 34, 'end_frame': 37}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[4] well-formed -- {'target_position': 4, 'label': 5, 'start_frame': 37, 'end_frame': 39}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[4] ordered -- {'target_position': 4, 'label': 5, 'start_frame': 37, 'end_frame': 39}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[5] well-formed -- {'target_position': 5, 'label': 8, 'start_frame': 45, 'end_frame': 53}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 interval[5] ordered -- {'target_position': 5, 'label': 8, 'start_frame': 45, 'end_frame': 53}
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 windows <=64 frames -- [55]
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 alignment peak <=128KiB -- 12626 B
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 acoustic peak >0
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 head calls formula -- 1 vs 1
+[PASS] random-12 tgt=[4, 3, 5, 6, 5, 8] T=55 recomputed frames formula -- 0 vs 0
+[PASS] random-13 tgt=[3, 7] T=152 legal
+[PASS] random-13 tgt=[3, 7] T=152 score vs full Viterbi <=1e-6 -- stream=-321.28907597386626 ref=-321.28907597386626 diff=0.000e+00
+[PASS] random-13 tgt=[3, 7] T=152 intervals identical -- stream=[{'target_position': 0, 'label': 3, 'start_frame': 8, 'end_frame': 47}, {'target_position': 1, 'label': 7, 'start_frame': 47, 'end_frame': 152}] ref=[{'target_position': 0, 'label': 3, 'start_frame': 8, 'end_frame': 47}, {'target_position': 1, 'label': 7, 'start_frame': 47, 'end_frame': 152}]
+[PASS] random-13 tgt=[3, 7] T=152 full state path identical -- mismatch frames=[]
+[PASS] random-13 tgt=[3, 7] T=152 interval[0] well-formed -- {'target_position': 0, 'label': 3, 'start_frame': 8, 'end_frame': 47}
+[PASS] random-13 tgt=[3, 7] T=152 interval[0] ordered -- {'target_position': 0, 'label': 3, 'start_frame': 8, 'end_frame': 47}
+[PASS] random-13 tgt=[3, 7] T=152 interval[1] well-formed -- {'target_position': 1, 'label': 7, 'start_frame': 47, 'end_frame': 152}
+[PASS] random-13 tgt=[3, 7] T=152 interval[1] ordered -- {'target_position': 1, 'label': 7, 'start_frame': 47, 'end_frame': 152}
+[PASS] random-13 tgt=[3, 7] T=152 windows <=64 frames -- [64, 64, 24]
+[PASS] random-13 tgt=[3, 7] T=152 alignment peak <=128KiB -- 5832 B
+[PASS] random-13 tgt=[3, 7] T=152 acoustic peak >0
+[PASS] random-13 tgt=[3, 7] T=152 head calls formula -- 6 vs 6
+[PASS] random-13 tgt=[3, 7] T=152 recomputed frames formula -- 152 vs 152
+[PASS] max-size T=4096 L=32 legal
+[PASS] max-size T=4096 L=32 score vs full Viterbi <=1e-6 -- stream=-10536.447121390607 ref=-10536.447121390607 diff=0.000e+00
+[PASS] max-size T=4096 L=32 intervals identical -- stream=[{'target_position': 0, 'label': 1, 'start_frame': 136, 'end_frame': 145}, {'target_position': 1, 'label': 2, 'start_frame': 305, 'end_frame': 311}, {'target_position': 2, 'label': 3, 'start_frame': 360, 'end_frame': 373}, {'target_position': 3, 'label': 4, 'start_frame': 386, 'end_frame': 394}, {'target_position': 4, 'label': 5, 'start_frame': 394, 'end_frame': 425}, {'target_position': 5, 'label': 6, 'start_frame': 431, 'end_frame': 487}, {'target_position': 6, 'label': 7, 'start_frame': 709, 'end_frame': 720}, {'target_position': 7, 'label': 8, 'start_frame': 754, 'end_frame': 1402}, {'target_position': 8, 'label': 9, 'start_frame': 1410, 'end_frame': 1411}, {'target_position': 9, 'label': 10, 'start_frame': 1415, 'end_frame': 1416}, {'target_position': 10, 'label': 1, 'start_frame': 1417, 'end_frame': 1504}, {'target_position': 11, 'label': 2, 'start_frame': 1948, 'end_frame': 1958}, {'target_position': 12, 'label': 3, 'start_frame': 2020, 'end_frame': 2035}, {'target_position': 13, 'label': 4, 'start_frame': 2073, 'end_frame': 2081}, {'target_position': 14, 'label': 5, 'start_frame': 2116, 'end_frame': 2158}, {'target_position': 15, 'label': 6, 'start_frame': 2171, 'end_frame': 2218}, {'target_position': 16, 'label': 7, 'start_frame': 2314, 'end_frame': 2338}, {'target_position': 17, 'label': 8, 'start_frame': 2601, 'end_frame': 3020}, {'target_position': 18, 'label': 9, 'start_frame': 3032, 'end_frame': 3036}, {'target_position': 19, 'label': 10, 'start_frame': 3038, 'end_frame': 3043}, {'target_position': 20, 'label': 1, 'start_frame': 3048, 'end_frame': 3066}, {'target_position': 21, 'label': 2, 'start_frame': 3110, 'end_frame': 3116}, {'target_position': 22, 'label': 3, 'start_frame': 3148, 'end_frame': 3156}, {'target_position': 23, 'label': 4, 'start_frame': 3190, 'end_frame': 3204}, {'target_position': 24, 'label': 5, 'start_frame': 3240, 'end_frame': 3251}, {'target_position': 25, 'label': 6, 'start_frame': 3306, 'end_frame': 3413}, {'target_position': 26, 'label': 7, 'start_frame': 3468, 'end_frame': 3474}, {'target_position': 27, 'label': 8, 'start_frame': 3483, 'end_frame': 3589}, {'target_position': 28, 'label': 9, 'start_frame': 3974, 'end_frame': 4002}, {'target_position': 29, 'label': 10, 'start_frame': 4003, 'end_frame': 4004}, {'target_position': 30, 'label': 1, 'start_frame': 4035, 'end_frame': 4059}, {'target_position': 31, 'label': 2, 'start_frame': 4074, 'end_frame': 4079}] ref=[{'target_position': 0, 'label': 1, 'start_frame': 136, 'end_frame': 145}, {'target_position': 1, 'label': 2, 'start_frame': 305, 'end_frame': 311}, {'target_position': 2, 'label': 3, 'start_frame': 360, 'end_frame': 373}, {'target_position': 3, 'label': 4, 'start_frame': 386, 'end_frame': 394}, {'target_position': 4, 'label': 5, 'start_frame': 394, 'end_frame': 425}, {'target_position': 5, 'label': 6, 'start_frame': 431, 'end_frame': 487}, {'target_position': 6, 'label': 7, 'start_frame': 709, 'end_frame': 720}, {'target_position': 7, 'label': 8, 'start_frame': 754, 'end_frame': 1402}, {'target_position': 8, 'label': 9, 'start_frame': 1410, 'end_frame': 1411}, {'target_position': 9, 'label': 10, 'start_frame': 1415, 'end_frame': 1416}, {'target_position': 10, 'label': 1, 'start_frame': 1417, 'end_frame': 1504}, {'target_position': 11, 'label': 2, 'start_frame': 1948, 'end_frame': 1958}, {'target_position': 12, 'label': 3, 'start_frame': 2020, 'end_frame': 2035}, {'target_position': 13, 'label': 4, 'start_frame': 2073, 'end_frame': 2081}, {'target_position': 14, 'label': 5, 'start_frame': 2116, 'end_frame': 2158}, {'target_position': 15, 'label': 6, 'start_frame': 2171, 'end_frame': 2218}, {'target_position': 16, 'label': 7, 'start_frame': 2314, 'end_frame': 2338}, {'target_position': 17, 'label': 8, 'start_frame': 2601, 'end_frame': 3020}, {'target_position': 18, 'label': 9, 'start_frame': 3032, 'end_frame': 3036}, {'target_position': 19, 'label': 10, 'start_frame': 3038, 'end_frame': 3043}, {'target_position': 20, 'label': 1, 'start_frame': 3048, 'end_frame': 3066}, {'target_position': 21, 'label': 2, 'start_frame': 3110, 'end_frame': 3116}, {'target_position': 22, 'label': 3, 'start_frame': 3148, 'end_frame': 3156}, {'target_position': 23, 'label': 4, 'start_frame': 3190, 'end_frame': 3204}, {'target_position': 24, 'label': 5, 'start_frame': 3240, 'end_frame': 3251}, {'target_position': 25, 'label': 6, 'start_frame': 3306, 'end_frame': 3413}, {'target_position': 26, 'label': 7, 'start_frame': 3468, 'end_frame': 3474}, {'target_position': 27, 'label': 8, 'start_frame': 3483, 'end_frame': 3589}, {'target_position': 28, 'label': 9, 'start_frame': 3974, 'end_frame': 4002}, {'target_position': 29, 'label': 10, 'start_frame': 4003, 'end_frame': 4004}, {'target_position': 30, 'label': 1, 'start_frame': 4035, 'end_frame': 4059}, {'target_position': 31, 'label': 2, 'start_frame': 4074, 'end_frame': 4079}]
+[PASS] max-size T=4096 L=32 full state path identical -- mismatch frames=[]
+[PASS] max-size T=4096 L=32 interval[0] well-formed -- {'target_position': 0, 'label': 1, 'start_frame': 136, 'end_frame': 145}
+[PASS] max-size T=4096 L=32 interval[0] ordered -- {'target_position': 0, 'label': 1, 'start_frame': 136, 'end_frame': 145}
+[PASS] max-size T=4096 L=32 interval[1] well-formed -- {'target_position': 1, 'label': 2, 'start_frame': 305, 'end_frame': 311}
+[PASS] max-size T=4096 L=32 interval[1] ordered -- {'target_position': 1, 'label': 2, 'start_frame': 305, 'end_frame': 311}
+[PASS] max-size T=4096 L=32 interval[2] well-formed -- {'target_position': 2, 'label': 3, 'start_frame': 360, 'end_frame': 373}
+[PASS] max-size T=4096 L=32 interval[2] ordered -- {'target_position': 2, 'label': 3, 'start_frame': 360, 'end_frame': 373}
+[PASS] max-size T=4096 L=32 interval[3] well-formed -- {'target_position': 3, 'label': 4, 'start_frame': 386, 'end_frame': 394}
+[PASS] max-size T=4096 L=32 interval[3] ordered -- {'target_position': 3, 'label': 4, 'start_frame': 386, 'end_frame': 394}
+[PASS] max-size T=4096 L=32 interval[4] well-formed -- {'target_position': 4, 'label': 5, 'start_frame': 394, 'end_frame': 425}
+[PASS] max-size T=4096 L=32 interval[4] ordered -- {'target_position': 4, 'label': 5, 'start_frame': 394, 'end_frame': 425}
+[PASS] max-size T=4096 L=32 interval[5] well-formed -- {'target_position': 5, 'label': 6, 'start_frame': 431, 'end_frame': 487}
+[PASS] max-size T=4096 L=32 interval[5] ordered -- {'target_position': 5, 'label': 6, 'start_frame': 431, 'end_frame': 487}
+[PASS] max-size T=4096 L=32 interval[6] well-formed -- {'target_position': 6, 'label': 7, 'start_frame': 709, 'end_frame': 720}
+[PASS] max-size T=4096 L=32 interval[6] ordered -- {'target_position': 6, 'label': 7, 'start_frame': 709, 'end_frame': 720}
+[PASS] max-size T=4096 L=32 interval[7] well-formed -- {'target_position': 7, 'label': 8, 'start_frame': 754, 'end_frame': 1402}
+[PASS] max-size T=4096 L=32 interval[7] ordered -- {'target_position': 7, 'label': 8, 'start_frame': 754, 'end_frame': 1402}
+[PASS] max-size T=4096 L=32 interval[8] well-formed -- {'target_position': 8, 'label': 9, 'start_frame': 1410, 'end_frame': 1411}
+[PASS] max-size T=4096 L=32 interval[8] ordered -- {'target_position': 8, 'label': 9, 'start_frame': 1410, 'end_frame': 1411}
+[PASS] max-size T=4096 L=32 interval[9] well-formed -- {'target_position': 9, 'label': 10, 'start_frame': 1415, 'end_frame': 1416}
+[PASS] max-size T=4096 L=32 interval[9] ordered -- {'target_position': 9, 'label': 10, 'start_frame': 1415, 'end_frame': 1416}
+[PASS] max-size T=4096 L=32 interval[10] well-formed -- {'target_position': 10, 'label': 1, 'start_frame': 1417, 'end_frame': 1504}
+[PASS] max-size T=4096 L=32 interval[10] ordered -- {'target_position': 10, 'label': 1, 'start_frame': 1417, 'end_frame': 1504}
+[PASS] max-size T=4096 L=32 interval[11] well-formed -- {'target_position': 11, 'label': 2, 'start_frame': 1948, 'end_frame': 1958}
+[PASS] max-size T=4096 L=32 interval[11] ordered -- {'target_position': 11, 'label': 2, 'start_frame': 1948, 'end_frame': 1958}
+[PASS] max-size T=4096 L=32 interval[12] well-formed -- {'target_position': 12, 'label': 3, 'start_frame': 2020, 'end_frame': 2035}
+[PASS] max-size T=4096 L=32 interval[12] ordered -- {'target_position': 12, 'label': 3, 'start_frame': 2020, 'end_frame': 2035}
+[PASS] max-size T=4096 L=32 interval[13] well-formed -- {'target_position': 13, 'label': 4, 'start_frame': 2073, 'end_frame': 2081}
+[PASS] max-size T=4096 L=32 interval[13] ordered -- {'target_position': 13, 'label': 4, 'start_frame': 2073, 'end_frame': 2081}
+[PASS] max-size T=4096 L=32 interval[14] well-formed -- {'target_position': 14, 'label': 5, 'start_frame': 2116, 'end_frame': 2158}
+[PASS] max-size T=4096 L=32 interval[14] ordered -- {'target_position': 14, 'label': 5, 'start_frame': 2116, 'end_frame': 2158}
+[PASS] max-size T=4096 L=32 interval[15] well-formed -- {'target_position': 15, 'label': 6, 'start_frame': 2171, 'end_frame': 2218}
+[PASS] max-size T=4096 L=32 interval[15] ordered -- {'target_position': 15, 'label': 6, 'start_frame': 2171, 'end_frame': 2218}
+[PASS] max-size T=4096 L=32 interval[16] well-formed -- {'target_position': 16, 'label': 7, 'start_frame': 2314, 'end_frame': 2338}
+[PASS] max-size T=4096 L=32 interval[16] ordered -- {'target_position': 16, 'label': 7, 'start_frame': 2314, 'end_frame': 2338}
+[PASS] max-size T=4096 L=32 interval[17] well-formed -- {'target_position': 17, 'label': 8, 'start_frame': 2601, 'end_frame': 3020}
+[PASS] max-size T=4096 L=32 interval[17] ordered -- {'target_position': 17, 'label': 8, 'start_frame': 2601, 'end_frame': 3020}
+[PASS] max-size T=4096 L=32 interval[18] well-formed -- {'target_position': 18, 'label': 9, 'start_frame': 3032, 'end_frame': 3036}
+[PASS] max-size T=4096 L=32 interval[18] ordered -- {'target_position': 18, 'label': 9, 'start_frame': 3032, 'end_frame': 3036}
+[PASS] max-size T=4096 L=32 interval[19] well-formed -- {'target_position': 19, 'label': 10, 'start_frame': 3038, 'end_frame': 3043}
+[PASS] max-size T=4096 L=32 interval[19] ordered -- {'target_position': 19, 'label': 10, 'start_frame': 3038, 'end_frame': 3043}
+[PASS] max-size T=4096 L=32 interval[20] well-formed -- {'target_position': 20, 'label': 1, 'start_frame': 3048, 'end_frame': 3066}
+[PASS] max-size T=4096 L=32 interval[20] ordered -- {'target_position': 20, 'label': 1, 'start_frame': 3048, 'end_frame': 3066}
+[PASS] max-size T=4096 L=32 interval[21] well-formed -- {'target_position': 21, 'label': 2, 'start_frame': 3110, 'end_frame': 3116}
+[PASS] max-size T=4096 L=32 interval[21] ordered -- {'target_position': 21, 'label': 2, 'start_frame': 3110, 'end_frame': 3116}
+[PASS] max-size T=4096 L=32 interval[22] well-formed -- {'target_position': 22, 'label': 3, 'start_frame': 3148, 'end_frame': 3156}
+[PASS] max-size T=4096 L=32 interval[22] ordered -- {'target_position': 22, 'label': 3, 'start_frame': 3148, 'end_frame': 3156}
+[PASS] max-size T=4096 L=32 interval[23] well-formed -- {'target_position': 23, 'label': 4, 'start_frame': 3190, 'end_frame': 3204}
+[PASS] max-size T=4096 L=32 interval[23] ordered -- {'target_position': 23, 'label': 4, 'start_frame': 3190, 'end_frame': 3204}
+[PASS] max-size T=4096 L=32 interval[24] well-formed -- {'target_position': 24, 'label': 5, 'start_frame': 3240, 'end_frame': 3251}
+[PASS] max-size T=4096 L=32 interval[24] ordered -- {'target_position': 24, 'label': 5, 'start_frame': 3240, 'end_frame': 3251}
+[PASS] max-size T=4096 L=32 interval[25] well-formed -- {'target_position': 25, 'label': 6, 'start_frame': 3306, 'end_frame': 3413}
+[PASS] max-size T=4096 L=32 interval[25] ordered -- {'target_position': 25, 'label': 6, 'start_frame': 3306, 'end_frame': 3413}
+[PASS] max-size T=4096 L=32 interval[26] well-formed -- {'target_position': 26, 'label': 7, 'start_frame': 3468, 'end_frame': 3474}
+[PASS] max-size T=4096 L=32 interval[26] ordered -- {'target_position': 26, 'label': 7, 'start_frame': 3468, 'end_frame': 3474}
+[PASS] max-size T=4096 L=32 interval[27] well-formed -- {'target_position': 27, 'label': 8, 'start_frame': 3483, 'end_frame': 3589}
+[PASS] max-size T=4096 L=32 interval[27] ordered -- {'target_position': 27, 'label': 8, 'start_frame': 3483, 'end_frame': 3589}
+[PASS] max-size T=4096 L=32 interval[28] well-formed -- {'target_position': 28, 'label': 9, 'start_frame': 3974, 'end_frame': 4002}
+[PASS] max-size T=4096 L=32 interval[28] ordered -- {'target_position': 28, 'label': 9, 'start_frame': 3974, 'end_frame': 4002}
+[PASS] max-size T=4096 L=32 interval[29] well-formed -- {'target_position': 29, 'label': 10, 'start_frame': 4003, 'end_frame': 4004}
+[PASS] max-size T=4096 L=32 interval[29] ordered -- {'target_position': 29, 'label': 10, 'start_frame': 4003, 'end_frame': 4004}
+[PASS] max-size T=4096 L=32 interval[30] well-formed -- {'target_position': 30, 'label': 1, 'start_frame': 4035, 'end_frame': 4059}
+[PASS] max-size T=4096 L=32 interval[30] ordered -- {'target_position': 30, 'label': 1, 'start_frame': 4035, 'end_frame': 4059}
+[PASS] max-size T=4096 L=32 interval[31] well-formed -- {'target_position': 31, 'label': 2, 'start_frame': 4074, 'end_frame': 4079}
+[PASS] max-size T=4096 L=32 interval[31] ordered -- {'target_position': 31, 'label': 2, 'start_frame': 4074, 'end_frame': 4079}
+[PASS] max-size T=4096 L=32 windows <=64 frames -- [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64]
+[PASS] max-size T=4096 L=32 alignment peak <=128KiB -- 109656 B
+[PASS] max-size T=4096 L=32 acoustic peak >0
+[PASS] max-size T=4096 L=32 head calls formula -- 128 vs 128
+[PASS] max-size T=4096 L=32 recomputed frames formula -- 4096 vs 4096
+[PASS] max-size full state path identical to full Viterbi
+[PASS] max-size windows all <=64 -- [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64]
+[PASS] max-size window count == ceil(4096/64)=64 -- 64
+[PASS] max-size head calls == 128 (64 forward + 64 recompute) -- 128
+[PASS] max-size recomputed frames == 4096 -- 4096
+[PASS] max-size alignment peak <=128KiB -- 109656 B
+[PASS] repeat [3,3] two separate intervals -- [{'target_position': 0, 'label': 3, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 3, 'start_frame': 4, 'end_frame': 5}]
+[PASS] triple repeat three ordered segments -- [{'target_position': 0, 'label': 4, 'start_frame': 0, 'end_frame': 1}, {'target_position': 1, 'label': 4, 'start_frame': 4, 'end_frame': 5}, {'target_position': 2, 'label': 4, 'start_frame': 6, 'end_frame': 10}]
+[PASS] re-chunk score identical -- -168.1244823962866 vs -168.1244823962866
+[PASS] re-chunk intervals identical
+[PASS] padding-content score identical
+[PASS] padding-content intervals identical
+[PASS] padding frames skipped
+[PASS] order-invariance score inv
+[PASS] order-invariance intervals inv
+[PASS] order-invariance score other
+[PASS] order-invariance intervals other
+[PASS] order-invariance score third
+[PASS] order-invariance intervals third
+[PASS] batch(2 recs, 58 frames) single forward -- {'recordings_received': 2, 'recordings_legal': 2, 'recordings_illegal': 0, 'head_forward_calls': 1, 'recomputed_alignment_frames': 0, 'acoustic_output_peak_bytes': 8352, 'alignment_peak_bytes': 3584, 'single_forward_batched': True, 'shared_acoustic_head': {'vocab_size_V': 9, 'feature_dim_D': 5, 'head_provided': True, 'deterministic_seed': None}}
+[PASS] batch per-rec calls zero & flagged
+[PASS] batch recomputed frames zero
+[PASS] batched==solo score batch-a
+[PASS] batched==solo intervals batch-a
+[PASS] batched==solo score batch-b
+[PASS] batched==solo intervals batch-b
+[PASS] total==64 still single forward -- 1
+[PASS] total==65 no batching, 2 calls -- 2/tmp/ctc-venv/lib/python3.11/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+2026-12-08 19:16:00,634 INFO httpx: HTTP Request: GET http://testserver/health "HTTP/1.1 200 OK"
+2026-12-08 19:16:00,649 INFO ctc_chunk.api: batch align ok: recs=2 legal=2 head_calls=1 recomputed=0 acoustic_peak=8352 align_peak=3584 single_forward_batched=True
+2026-12-08 19:16:00,649 INFO httpx: HTTP Request: POST http://testserver/align/batch "HTTP/1.1 200 OK"
+2026-12-08 19:16:00,663 INFO ctc_chunk.api: batch align ok: recs=3 legal=2 head_calls=1 recomputed=0 acoustic_peak=8352 align_peak=3584 single_forward_batched=True
+2026-12-08 19:16:00,664 INFO httpx: HTTP Request: POST http://testserver/api/ctc/align/batch "HTTP/1.1 200 OK"
+2026-12-08 19:16:00,668 WARNING ctc_chunk.api: bad batch request: 录音号必须唯一，收到重复：['dup', 'dup']
+2026-12-08 19:16:00,668 INFO httpx: HTTP Request: POST http://testserver/align/batch "HTTP/1.1 400 Bad Request"
+2026-12-08 19:16:00,671 WARNING ctc_chunk.api: bad batch request: recordings 必须是包含 1..4 条录音的非空数组
+2026-12-08 19:16:00,671 INFO httpx: HTTP Request: POST http://testserver/align/batch "HTTP/1.1 400 Bad Request"
+
+[PASS] 4 recordings no batching, 4 calls
+[PASS] 2 legal + 1 illegal: single batched forward -- {'recordings_received': 3, 'recordings_legal': 2, 'recordings_illegal': 1, 'head_forward_calls': 1, 'recomputed_alignment_frames': 0, 'acoustic_output_peak_bytes': 8352, 'alignment_peak_bytes': 3584, 'single_forward_batched': True, 'shared_acoustic_head': {'vocab_size_V': 9, 'feature_dim_D': 5, 'head_provided': True, 'deterministic_seed': None}}
+[PASS] illegal rec reason only, empty intervals -- 录音 ill-short 无合法 CTC 对齐：目标长度 L=2，其中相邻相同标签 1 对，每对须由至少 1 个空白(0)帧隔开，故至少需要 3 个有效帧，而有效帧合计 T=1（各块有效帧 [1]）。
+[PASS] legal recs still computed in mixed batch
+[PASS] long-a windows [64,64,64,8] -- [64, 64, 64, 8]
+[PASS] long-a calls=8 recomputed=200 -- (8, 200)
+[PASS] long-b windows [64,6] calls=4 recomputed=70 -- ([64, 6], 4, 70)
+[PASS] batch long no batching
+[PASS] batch long total calls=12
+[PASS] batch long recomputed=270
+[PASS] batch long alignment peak <=128KiB -- 12784 B
+[PASS] 5 recordings rejected -- 单请求最多 4 条录音，收到 5
+[PASS] 4097 valid frames rejected -- 录音 over 有效帧 4097 超过单条上限 4096（补齐帧不计入）
+[PASS] 4096 valid + 128 padding accepted -- {'total_valid_frames': 4096, 'padded_frames_skipped': 128, 'window_valid_frames': [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64], 'head_forward_calls': 128, 'recomputed_alignment_frames': 4096, 'acoustic_output_peak_bytes': 9216, 'alignment_peak_bytes': 12216, 'batched_single_forward': False, 'memory_breakdown': {'dtype': 'float64', 'dtype_bytes': 8, 'expanded_length_U': 5, 'window_count': 64, 'window_valid_frames': [64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64], 'boundary_checkpoint_bytes': 2520, 'max_forward_valid_frames': 64, 'max_forward_valid_frames_limit': 64, 'acoustic_output_peak_note': '任何时刻驻留的声学输出至多覆盖 64 个有效帧', 'alignment_budget_bytes': 131072, 'batched_single_forward': False, 'acoustic_output_peak_bytes': 9216, 'alignment_peak_accounting': '对齐峰值=窗口边界检查点 + 单窗 Viterbi 分数表(A,float64) + 回溯选择表(choice,int8) + 最终路径张量(int8,T 帧) + 发射表(E,float64) + 行递推临时量；全程不保留整段 DP 表，任一时刻只驻留当前窗口的表'}}
+[PASS] 33 labels rejected -- 录音 l33 目标标签 33 个，超过上限 32
+[PASS] duplicate recording_id rejected -- 录音号必须唯一，收到重复：['dup', 'dup']
+[PASS] blank label in targets rejected -- 录音 z targets 含空白标签 0；目标只允许非空标签 (>=1)
+[PASS] float32 precision rejected -- 批量强制对齐接口按要求仅支持 float64 计算
+[PASS] empty recordings rejected -- recordings 必须是包含 1..4 条录音的非空数组
+[PASS] label beyond vocab rejected -- 录音 v 目标标签 99 超出词表范围 [1, 8]
+[PASS] deterministic repeated runs
+[PASS] example batch_align_basic.json ok
+[PASS] basic example single forward
+[PASS] example batch_align_long.json ok
+[PASS] long example multi-window
+[PASS] example batch_align_illegal.json ok
+[PASS] illegal example one reason only
+[PASS] GET /health 200 -- {"status":"ok","service":"ctc-chunk-verify","version":"1.1.0","torch":"2.15.0+cpu","device":"cpu","torch_threads":4}
+[PASS] POST /align/batch 200 single forward -- {"service":"ctc-batch-forced-alignment","status":"ok","precision":"float64","limits":{"max_recordings":4,"max_valid_frames_per_recording":4096,"max_labels_per_recording":32,"max_forward_valid_frames":
+[PASS] alias path 200 with illegal rec -- {"service":"ctc-batch-forced-alignment","status":"ok","precision":"float64","limits":{"max_recordings":4,"max_valid_frames_per_recording":4096,"max_labels_per_recording":32,"max_forward_valid_frames":
+[PASS] duplicate id -> 400 -- {"detail":"录音号必须唯一，收到重复：['dup', 'dup']"}
+[PASS] empty recordings -> 400 -- {"detail":"recordings 必须是包含 1..4 条录音的非空数组"}
+
+==============================================================================
+BATCH SELF-CHECK ALL PASSED: 541 checks
+合批样例前向次数: 1；长录音批量前向次数: 12，重算帧数: 270
+声学输出峰值(max): 9216 B；对齐状态峰值(max): 12784 B (预算 131072 B)
